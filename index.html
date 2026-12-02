@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QCM Entraînement — Santé</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">⚓</span>
+    <div>
+      <h1>QCM Entraînement</h1>
+      <p class="subtitle">Banque de questions — tirage aléatoire corrigé</p>
+    </div>
+  </div>
+  <div class="score-pill" title="Total des points accumulés">
+    <span class="score-label">Points</span>
+    <span id="total-points" class="score-value">0,0</span>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button class="tab active" data-view="home">Nouvelle série</button>
+  <button class="tab" data-view="history">Historique</button>
+</nav>
+
+<main>
+  <!-- ACCUEIL -->
+  <section id="view-home" class="view active">
+    <div class="card">
+      <h2>1. Choisis tes chapitres</h2>
+      <div id="chapter-list" class="chapter-list"></div>
+      <div class="chapter-actions">
+        <button id="sel-all" class="btn ghost small">Tout cocher</button>
+        <button id="sel-none" class="btn ghost small">Tout décocher</button>
+        <span id="pool-info" class="muted"></span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>2. Nombre de questions</h2>
+      <div class="count-row">
+        <input type="range" id="q-count" min="1" max="87" value="10">
+        <span id="q-count-label" class="count-label">10</span>
+      </div>
+      <p id="count-hint" class="muted"></p>
+    </div>
+
+    <button id="start-btn" class="btn primary big">Générer la série ✦</button>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="view-quiz" class="view">
+    <div class="quiz-head">
+      <div class="progress-bar"><div id="progress-fill"></div></div>
+      <div class="quiz-meta">
+        <span id="quiz-pos" class="strong"></span>
+        <span id="quiz-chapter" class="muted"></span>
+      </div>
+    </div>
+
+    <div class="card question-card">
+      <div id="question-stem" class="stem"></div>
+      <div id="question-items" class="items"></div>
+    </div>
+
+    <div class="quiz-nav">
+      <button id="prev-btn" class="btn ghost">← Précédent</button>
+      <button id="next-btn" class="btn primary">Suivant →</button>
+      <button id="validate-btn" class="btn success hidden">Valider la série ✓</button>
+    </div>
+  </section>
+
+  <!-- CORRECTION -->
+  <section id="view-result" class="view">
+    <div class="card result-hero">
+      <h2>Résultat de la série</h2>
+      <div id="result-score" class="result-score"></div>
+      <div id="result-detail" class="result-detail"></div>
+    </div>
+    <div id="correction-list"></div>
+    <div class="quiz-nav">
+      <button id="again-btn" class="btn primary">Nouvelle série ↺</button>
+    </div>
+  </section>
+
+  <!-- HISTORIQUE -->
+  <section id="view-history" class="view">
+    <div class="card">
+      <div class="history-head">
+        <h2>Historique des séries</h2>
+        <button id="clear-history" class="btn danger small">Effacer l'historique</button>
+      </div>
+      <div id="stats-line" class="stats-line"></div>
+      <div id="history-table"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Barème : 0,2 point par item correctement jugé (max 1 point par question à 5 items). Tes données restent stockées localement dans ton navigateur.</p>
+</footer>
+
+<script src="data/questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2674 @@
+{
+ "version": 1,
+ "pointsPerItem": 0.2,
+ "chapters": [
+  {
+   "id": "f12",
+   "fiche": "Fiche 12",
+   "title": "Numérique et santé — La cybersécurité",
+   "questions": [
+    {
+     "n": 1,
+     "stem": "Parmi les propositions suivantes relatives à la cybersécurité, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'externalisation des systèmes d'information implique une uniformisation et une dilution des services",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "La dématérialisation permet d'améliorer l'efficacité et la qualité des soins",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "La dématérialisation diminue les risques liés à la confidentialité des informations",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Un citoyen peut, selon la loi informatique et libertés, refuser d'apparaître dans un fichier informatique",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "L'authenticité des données consiste à vérifier qu'une donnée n'a pas été modifiée",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "stem": "Parmi les propositions suivantes relatives à la cybersécurité, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "La dimension organisationnelle concerne notamment les individus et les organisations",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "La dimension physique concerne notamment les ordinateurs et leurs logiciels",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "La dimension logique comprend les outils informatiques et leur insertion dans les réseaux",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "La dimension physique prend en compte les besoins énergétiques des équipements",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "L'équilibre entre sécurité et contrainte est indépendant de la nature de l'activité",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "stem": "Parmi les propositions suivantes relatives à la cybersécurité, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'interconnexion des systèmes est une méthode de prévention des risques de cyberattaque",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "La redondance peut consister à faire fonctionner plusieurs éléments du système d'information simultanément",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "La redondance garantit qu'aucun composant physique ne pourra jamais tomber en panne",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Le système d'exploitation appartient aux couches inférieures du système",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Selon le RGPD, les données sur le nuage sont liées juridiquement aux lois du pays émetteur de l'information",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "stem": "Parmi les propositions suivantes relatives à l'ingénierie sociale, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Un navigateur internet peut vous alerter lors de l'accès à des sites frauduleux",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Elle peut reposer sur l'usurpation d'identité d'un technicien",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Elle nécessite obligatoirement une vulnérabilité matérielle du serveur",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Elle peut conduire une victime à ouvrir un courriel contenant un logiciel malveillant",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Changer de mot de passe régulièrement peut en être une réponse efficace",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "stem": "Parmi les propositions suivantes relatives à l'externalisation des systèmes d'information de santé, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Elle est favorisée par la complexité de l'écosystème numérique",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Elle s'accompagne généralement d'une diversification des services",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Une solution informatique utilisée dans un CHU peut être reprise par d'autres établissements",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "La concentration des services diminue les risques de cybersécurité",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Le choix d'un prestataire de cloud doit tenir compte de la localisation physique des données",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "stem": "Parmi les propositions suivantes relatives aux mesures de prévention et aux réactions face à une cyberattaque, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'utilisation de mots de passe différents entre différents logiciels est recommandée mais pose des problèmes évidents d'ergonomie au travail",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "L'authentification à deux facteurs nécessite l'utilisation d'un gestionnaire de mots de passe",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Un comportement informatique inhabituel peut justifier d'éteindre ou de débrancher l'ordinateur pour le faire analyser",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Il est recommandé de signaler une cyberattaque auprès de la gendarmerie nationale, de l'ANS ou de la CNIL",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Prévenir une attaque est toujours la première étape à suivre en cybersécurité",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "stem": "Parmi les propositions suivantes relatives à la politique de sécurité informatique, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Elle vise à anticiper les attaques et les pannes",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Elle doit prendre en compte les fonctionnalités, la sécurité et les coûts",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Elle impose de sécuriser tous les outils au niveau maximal, quelle que soit leur importance",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Elle nécessite d'identifier les risques et leurs conséquences",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Sa mise en place est recommandée par le RGPD",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "stem": "Parmi les propositions suivantes relatives au PCA et au PRA, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Le PRA vise à maintenir les soins malgré une panne du système d'information",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Le PCA peut prévoir un recours temporaire aux dossiers papier",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Le PCA nécessite le transfert de patients vers une autre structure",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "La durée maximale d'interruption est d'autant plus grande que la criticité du service est importante",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Le PRA peut nécessiter la réintégration de données produites pendant le PCA",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "stem": "Parmi les propositions suivantes relatives aux techniques de chiffrement et à la sécurité des postes de travail, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Le code César repose sur un décalage des lettres de l'alphabet",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Le chiffrement algorithmique symétrique utilise une seule clé de chiffrement",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Le chiffrement algorithmique nécessite de dissimuler son algorithme sous peine de révéler son chiffrement",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Les mises à jour peuvent corriger des failles de sécurité",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Un test de régression peut être réalisé avant de généraliser une mise à jour afin de limiter une défaillance du système",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "stem": "Parmi les propositions suivantes relatives aux données personnelles de santé et à leur protection, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "La saturation en oxygène et la pression artérielle sont des exemples de données de santé par nature",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Le nombre de pas quotidiens peut devenir une donnée de santé par croisement avec d'autres informations",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "La pseudonymisation est une transformation irréversible des données",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "L'anonymisation utilise des éléments destructifs pour rendre irréversible la perte de précision des données",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Le lieu de naissance appartient aux éléments indirects d'identification",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "fiche": "Fiche 11",
+   "title": "Numérique et santé — Les données de santé",
+   "questions": [
+    {
+     "n": 1,
+     "stem": "Concernant les données de santé, quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Une donnée de santé concerne exclusivement la santé physique d'une personne",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Une donnée de santé est avant tout une donnée à caractère personnel",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Les informations relatives aux remboursements peuvent constituer des données de santé",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Seules les informations directement issues d'un examen médical peuvent être considérées comme des données de santé",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Le caractère sanitaire d'une donnée dépend davantage de l'information qu'elle révèle que de son format",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "stem": "Concernant les catégories de données de santé, quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'adresse et la couverture sociale appartiennent aux données administratives",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Le PMSI regroupe l'ensemble des données cliniques",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Les données paracliniques comprennent notamment la biologie et l'imagerie",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Les informations thérapeutiques excluent la traçabilité des administrations médicamenteuses",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Le suivi du sommeil du patient constitue un exemple de données directes du patient",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "stem": "Concernant l'utilisation des données de santé, quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Les données administratives participent à l'identitovigilance",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Les données cliniques peuvent contribuer à établir un diagnostic",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Une erreur d'identité peut compromettre le transfert d'informations entre établissements",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Une erreur sur l'identité du patient peut avoir comme conséquence de rendre impossible le transfert d'un patient vers un autre hôpital",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Les données directement produites par le patient peuvent participer à la démarche diagnostique",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "stem": "Concernant le partage des données de santé, quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Le dossier patient informatisé peut être utilisé au sein d'un établissement de santé",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Le dossier patient informatisé est accessible dans Mon espace santé",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Le partage des données impose de vérifier les droits d'accès des destinataires",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "La traçabilité permet uniquement de savoir qui a demandé une information",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "stem": "Concernant les critères de qualité des données de santé, quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Une donnée sans unité ne remplit pas le critère d'exactitude",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "L'actualité d'une donnée est liée à sa date de production",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "La provenance permet de connaître le laboratoire d'analyse biologique dont est issu un taux d'hémoglobine",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "La standardisation permet la compatibilité des logiciels entre deux structures médicales différentes",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "stem": "Concernant les formats des données de santé, quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Le texte libre permet généralement une expression nuancée du raisonnement clinique",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Les données structurées sont nécessairement plus riches que le texte libre",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Les données structurées peuvent permettre la génération automatique d'alertes",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "La saisie de données structurées est moins exploitable que le texte libre",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "En pratique, les systèmes d'information de santé doivent faire un choix entre le texte libre et les données structurées",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "stem": "Concernant l'INS, quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Elle participe à l'identitovigilance des professionnels de santé",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Elle repose sur le NIR ou sur le NIA",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Elle est composée notamment du nom de naissance et des prénoms de naissance",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Elle comprend l'adresse du patient",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Elle vise à faciliter les échanges de données en réduisant les erreurs d'identification",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "stem": "Concernant l'urbanisation du système d'information de santé, quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Elle vise à organiser le système en composants cohérents et évolutifs",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Elle cherche à éviter l'accumulation de logiciels isolés",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Elle impose que tous les services hospitaliers utilisent exactement les mêmes fonctionnalités",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Elle contribue à limiter la fragmentation du parcours de soins",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Elle peut améliorer le pilotage de l'activité hospitalière",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "stem": "Concernant la « maison du numérique en santé », quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Le partage correspond à une transmission ciblée vers un ou plusieurs destinataires",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "L'INS et Pro Santé Connect appartiennent aux services socles",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Pro Santé Connect vise à faciliter l'authentification des professionnels",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Les logiciels de gestion d'officine constituent des services métiers",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Le RPPS constitue une réglementation européenne de protection des données",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "stem": "Concernant l'interopérabilité des systèmes d'information de santé, quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Elle implique la capacité à échanger des informations entre systèmes",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Elle suppose également une interprétation correcte des données transmises",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Le niveau syntaxique concerne notamment la structure des messages échangés",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Le niveau sémantique concerne le sens attribué aux informations reçues",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Deux logiciels capables de transférer un fichier sont nécessairement pleinement interopérables",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "stem": "Concernant le cadre d'interopérabilité des systèmes d'information de santé, quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'ATC est une classification destinée à coder les diagnostics psychiatriques",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Le CI-SIS contribue à définir des règles techniques pour les échanges",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "L'ANS contribue à assurer la cohérence entre programmes nationaux et services socles",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Le SNOMED CT permet d'envoyer des images de manière standardisée et sécurisée",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Le LOINC est notamment utilisé pour standardiser les informations de biologie médicale",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "stem": "Concernant les classifications et terminologies médicales, quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "La CCAM intervient dans le codage des actes et la facturation des séjours",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Le SNOMED CT possède une vocation multidisciplinaire",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "La CIM peut permettre d'identifier des groupes de patients atteints d'une pathologie donnée",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "La classification ATC permet de regrouper les médicaments par classes",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Le LOINC a été développé principalement pour sécuriser l'authentification des professionnels de santé",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "stem": "Concernant l'urbanisation du système de santé, quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Les cyberattaques constituent la problématique la plus importante dans la sécurisation des données de soin",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Les données identifiantes indirectes ne permettent jamais de remonter vers le patient",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Les environnements HDS visent à assurer un stockage fiable et sécurisé",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Les exigences HDS complètent les exigences de protection prévues par le RGPD",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Les entrepôts de données de santé sont destinés exclusivement à la recherche",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "stem": "Concernant les cyberattaques visant les établissements de santé, quelle(s) proposition(s) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Une fuite de mot de passe peut constituer un point d'entrée d'une cyberattaque",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Une session informatique laissée ouverte peut représenter une vulnérabilité",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Une cyberattaque peut entraîner une indisponibilité du dossier patient informatisé",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Le retour temporaire au dossier papier au cours d'une cyberattaque élimine tout risque d'erreur",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Des exercices simulant des tentatives de phishing peuvent participer à la prévention",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f16",
+   "fiche": "Fiche 16",
+   "title": "Numérique et santé — Les objets connectés et la télésanté",
+   "questions": [
+    {
+     "n": 1,
+     "stem": "Parmi les propositions suivantes relatives aux objets connectés, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Les objets connectés peuvent relever, stocker et utiliser des informations",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Il existe trois familles : les objets connectés, les applications de santé et les dispositifs médicaux",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Le marquage CE d'un objet connecté est obligatoire pour sa mise sur le marché",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Un objet connecté qui mesure le pouls est de facto un DM",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Les objets connectés sont plus exigeants dans leurs fonctionnements que les DM",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "stem": "Parmi les propositions suivantes relatives aux dispositifs médicaux, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Un DM peut être composé d'un médicament si son action ne repose pas sur l'action de son principe actif",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Un objet connecté avec une finalité médicale est un dispositif médical",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "La finalité du produit est définie par la loi",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Un DM et un objet connecté peuvent avoir les mêmes caractéristiques",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Les modalités de mise sur le marché d'un DM sont les mêmes que pour les médicaments",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "stem": "Parmi les propositions suivantes relatives aux DM et aux objets connectés, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Un DM sans un service rendu ou une amélioration du service rendu suffisant ne peut prétendre au marquage CE",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Les essais cliniques du DM sont qualifiés comme essais pivots",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Les études mesurant si le DM est efficace et sûr sont généralement réalisées sur un nombre limité de patients",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "La saturation en oxygène mesurée par une montre sport peut être utilisée pour un diagnostic médical",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "La matériovigilance est le suivi du dispositif médical durant les essais cliniques",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "stem": "Parmi les propositions suivantes relatives aux dispositifs médicaux, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "B",
+       "text": "La classe 2a comprend notamment les lentilles de contact",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "La classe 2b comprend notamment les produits de lavage des lentilles",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "La classe 3 regroupe les DM les plus à risque comme les DMI",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Les exigences de contrôle sont identiques quelle que soit la classe du dispositif médical",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "stem": "Parmi les propositions suivantes relatives à la télésanté, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "La télésanté peut permettre de mettre en lien le patient avec un auxiliaire médical",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "La téléassistance appartient à la télémédecine",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "La téléassistance et la téléexpertise sont asynchrones",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Dans la téléexpertise, l'avis est centralisé sur le médecin traitant, qui va revoir son patient",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "La télésurveillance consiste à solliciter l'avis d'un autre professionnel de santé",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "stem": "Parmi les propositions suivantes, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Sa mise en place implique de partir de l'objectif clinique pour définir les besoins",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "La téléconsultation peut être imposée au patient",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "La télésanté garantit l'accès à la santé pour tous",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Il faut toujours rechercher une qualité équivalente de la consultation et de l'expertise, en présentiel ou à distance",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "stem": "Parmi les propositions suivantes relatives à la télésanté, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Le compte rendu d'un acte de télémédecine décrit la nature de l'acte de télésanté",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Le compte rendu d'un acte de télémédecine permet le remboursement de l'acte de télémédecine",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Les capacités sensorielles et motrices du patient doivent permettre l'acte de télésanté",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Le suivi du sommeil à distance par un dispositif médical appartient à la télésurveillance",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Le RGPD s'applique à la circulation des informations du patient et à l'accès au logiciel",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f15",
+   "fiche": "Fiche 15",
+   "title": "Numérique et santé — La recherche des informations probantes",
+   "questions": [
+    {
+     "n": 1,
+     "stem": "Parmi les propositions suivantes relatives à la recherche des informations probantes, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'attribution aléatoire dans un essai contrôlé randomisé protège des aléas pratiques du hasard",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Il faut chercher à remonter à la source primaire si l'information est de seconde main",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Un intérêt financier des auteurs signifie forcément un message fallacieux",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "La désinformation est une information non fiable énoncée sans justification",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Dans une étude sur le cancer du poumon, le biais de sélection peut impliquer de n'accepter que des fumeurs",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "stem": "Parmi les propositions suivantes relatives à la recherche des informations probantes, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "D'un point de vue éthique, on se doit de prendre les décisions à la lumière de la mise à jour des connaissances",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Les études de cas témoins offrent une crédibilité de résultat plus forte que les essais contrôlés randomisés",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "La désinformation est une information non fiable à visée malveillante",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "La randomisation permet de s'affranchir du biais de sélection",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "La mésinformation ne peut pas être relayée par un tiers",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "stem": "Parmi les propositions suivantes relatives à la recherche des informations probantes, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Une citation hors contexte, dans un magazine, d'une étude prometteuse peut faire croire au lecteur que le traitement est en bonne voie d'être efficace",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Le biais de confusion consiste à oublier de prendre en compte un facteur qui agit sur les deux éléments de l'association étudiée",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Les séries de cas fournissent les meilleures preuves scientifiques",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "La capture d'écran d'un faux site imitant la HAS ou l'ANSM est un exemple de désinformation",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Un essai randomisé pour une question de fréquence est inutile",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "stem": "Parmi les propositions suivantes relatives à la recherche des informations probantes, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "La mésinformation est une perte de fiabilité de l'information tout au long de la chaîne de communication",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "L'expertise clinique consiste uniquement dans l'application des méthodes décrites par les sociétés savantes",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "L'expertise clinique repose sur les connaissances du cursus universitaire et l'expérience professionnelle",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Le patient a le droit de donner son avis et ses envies",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Le biais de confusion consiste à oublier de prendre en compte un facteur qui agit sur les deux éléments de l'association étudiée",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "stem": "Parmi les propositions suivantes relatives à la recherche des informations probantes, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "En recherche, l'intelligence artificielle générative est largement utilisée comme moteur de recherche",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "L'association Euro-Pharmat est une société savante composée d'experts en dispositifs médicaux",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Aujourd'hui, environ 50 % du contenu d'internet sont des données générées par l'IA générative",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Les bases de données et les moteurs de recherche sont privilégiés pour la recherche thématique",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Une étude sera d'autant plus citée par l'IA qu'elle sera récente",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "stem": "Parmi les propositions suivantes relatives à la recherche des informations probantes, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Les revues systématiques permettent de savoir combien d'études présentent un résultat donné",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Les études observationnelles ne comprennent jamais d'interruptions de traitement",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Une différence de résultats entre les deux groupes d'un essai contrôlé randomisé d'un médicament n'est pas une preuve absolue de l'effet du médicament",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "À la sélection des patients d'une étude rétrospective, l'ensemble des données existe déjà",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "En fonction de la question posée, une étude observationnelle et une étude interventionnelle n'obtiennent pas forcément les mêmes résultats",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "stem": "Un patient vous demande un traitement vu dans un magazine à propos d'une étude. Parmi les propositions suivantes, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Il suffit de se fier à la citation du magazine",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Il faut s'interroger sur les intérêts scientifiques ou financiers des auteurs",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Si c'est une étude dont on a déjà entendu parler à la radio, elle est nécessairement fiable",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Il faut se demander si l'étude concerne le patient",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Il faut remonter à l'information source du magazine pour évaluer la méthode de l'étude",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "fiche": "Fiche 9",
+   "title": "Anthropologie — Les primates et la lignée humaine",
+   "questions": [
+    {
+     "n": 1,
+     "stem": "Parmi les propositions suivantes relatives aux quatre domaines de l'anthropologie, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'anthropologie socio-culturelle étudie notamment les pratiques et les organisations sociales",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "L'archéologie étudie les cultures humaines passées notamment à travers les artefacts",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "L'anthropologie biologique étudie la diversité humaine actuelle et passée",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "La paléoanthropologie est un sous-domaine de l'archéologie",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "stem": "Parmi les propositions suivantes relatives aux primates, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "De nombreuses espèces de primates vivent dans les zones tropicales et subtropicales d'Afrique, d'Asie et d'Amérique",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Ils possèdent un odorat très développé, proche des canidés",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Leur vision est en couleur, permettant une meilleure reconnaissance des aliments",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "La vie sociale des primates peut comporter des hiérarchies, des alliances et de l'apprentissage social",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Leur reproduction est principalement ovipare avec une maturation tardive des jeunes",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "stem": "Parmi les propositions suivantes relatives aux visions de l'évolution de la lignée humaine, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Jusque dans les années 1980, la lignée humaine était considérée comme arborescente et buissonnante",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Selon la vision actuelle, plusieurs espèces humaines et préhumaines ont vécu simultanément",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Linné est à l'origine du mot primate dont l'étymologie renvoie au terme « premier »",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Selon la vision actuelle, l'évolution de la lignée humaine correspond à une progression linéaire obligatoire vers Homo sapiens",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Selon la vision actuelle, la radiation adaptative participe à cette vision de l'évolution",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "stem": "Parmi les propositions suivantes relatives à la bipédie chez les primates, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "La bipédie occasionnelle correspond à un recours ponctuel à la marche bipède",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Les chimpanzés et les bonobos peuvent présenter une bipédie habituelle",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "La bipédie implique une transformation anatomique des crânes jusqu'aux pieds",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "La bipédie permanente est une bipédie exclusive sur le long terme",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "La bipédie permanente est présente chez les représentants du genre Homo depuis au moins 5 millions d'années",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "stem": "Parmi les propositions suivantes relatives au principe d'emboîtement, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "La sous-famille des hominidés appartient à la famille des homininés",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Les Platyrhiniens regroupent les singes de l'Ancien Monde",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Les hominoïdes regroupent l'homme, les chimpanzés, les grands singes et les tarsiers",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Les membres des haplorrhiniens sont caractérisés par la perte du rhinarium",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Les gorilles sont nos plus proches parents actuels",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "stem": "Parmi les propositions suivantes relatives aux critères de classification de la lignée humaine, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "De manière générale, la taille fait la fonction",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "La bipédie est le critère actuellement déterminant d'appartenance à la lignée humaine",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "La bipédie est rare chez les primates mais non exclusive à la lignée humaine",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "L'augmentation de la taille de la capacité crânienne est une caractéristique tardive chez les primates",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "L'utilisation d'outils comme critère d'appartenance à la lignée humaine impliquerait de retenir les chimpanzés",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "stem": "Parmi les propositions suivantes relatives aux hypothèses expliquant l'évolution de la bipédie, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'hypothèse de la savane est associée à un contexte de réchauffement global et d'aridification",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Le modèle du Rift est-africain est associé à Yves Coppens dans les années 1980",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Le modèle du Rift est-africain est aujourd'hui confirmé par l'absence de fossile d'homininé à l'ouest du rift",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "La théorie du Rift est-africain correspond à une spéciation allopatrique",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "stem": "Parmi les propositions suivantes relatives à Orrorin tugenensis, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Il est daté d'environ 5,7 à 6,1 millions d'années",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Il a été découvert au Kenya",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "La morphologie de certains fragments de fémur suggère une bipédie partielle",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Son squelette confirme l'hypothèse de la savane",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Les éléments des membres supérieurs indiquent une faible adaptation arboricole",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "stem": "Parmi les propositions suivantes relatives à Ardipithecus kadabba, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Il est daté d'environ 5,8 à 5,2 millions d'années",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Il a été décrit à partir de fossiles d'Afrique du Sud",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Sa locomotion est décrite comme mixte",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Il vivait exclusivement dans une savane sèche et ouverte",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "stem": "Parmi les propositions suivantes relatives aux australopithèques graciles, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Australopithecus anamensis est probablement le plus ancien australopithèque connu",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Australopithecus africanus a été découvert en Afrique du Sud",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Australopithecus garhi est contemporain des tout premiers Homo",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Australopithecus garhi n'a jamais été associé à l'utilisation d'outils",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Australopithecus africanus est daté d'environ 6 millions d'années",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "stem": "Parmi les propositions suivantes relatives à Homo habilis, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Il apparaît à partir d'environ 2,5 millions d'années",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Sa mâchoire est plus fine que celle des paranthropes",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Il est totalement dépourvu de toute capacité arboricole",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Il apparaît après la disparition complète des australopithèques",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "La consommation de moelle, via l'utilisation d'outils, est concomitante avec l'encéphalisation progressive du genre Homo",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "stem": "Parmi les propositions suivantes relatives aux Néandertaliens, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Ils ont vécu en Europe et en Asie occidentale",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Leur morphologie comporte des adaptations au froid, notamment un corps robuste",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Ils possèdent une capacité crânienne équivalente à celle de l'Homo sapiens",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Ils disparaissent vers 300 000 ans",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Ils apparaissent avant les Homo sapiens",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "stem": "Parmi les propositions suivantes relatives au genre Homo, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Le cas d'El Sidrón suggère une possible utilisation de ressources naturelles à visée thérapeutique chez l'Homo sapiens",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Le cas de Shanidar 1 témoigne d'une survie prolongée malgré plusieurs handicaps sévères",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Les premiers signes de soin apparaissent avec l'Homo habilis",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Les interactions entre Néandertaliens et Homo sapiens auraient vraisemblablement abouti à de multiples conflits",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "L'Homo sapiens est une espèce pure remplaçant toutes les autres",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "stem": "Parmi les propositions suivantes relatives à Homo sapiens, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Homo sapiens apparaît en Afrique il y a environ 315 000 ans",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Toute hybridation entre espèces Homo est impossible",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Les études archéologiques montrent la création d'objets complexes parfois non utilitaires",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Il est dépourvu de menton marqué",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Sa morphologie est globalement plus gracile que celle des autres espèces du genre Homo",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "stem": "Parmi les propositions suivantes relatives à l'origine des humains modernes, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Le modèle « Out of Africa » combine des éléments des modèles « multirégional » et « d'assimilation »",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Le modèle multirégional propose que les humains modernes soient apparus en Afrique avant de se diffuser dans le reste du monde",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Le modèle d'assimilation est le plus compatible avec les données génétiques actuelles",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Notre ADN actuel est totalement dépourvu d'ADN néandertalien",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "La divergence homme-chimpanzé s'est effectuée entre 7 et 13 millions d'années",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "fiche": "Fiche 8",
+   "title": "Anthropologie — L'évolution des espèces",
+   "questions": [
+    {
+     "n": 1,
+     "stem": "Parmi les propositions suivantes relatives à la théorie de l'évolution, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "B",
+       "text": "Elle n'implique aucun jugement de valeur entre les espèces",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Aucune espèce n'est considérée comme supérieure ou plus évoluée qu'une autre",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "L'homme n'occupe pas une place à part dans le processus évolutif",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Tant qu'il existe du vivant, le processus évolutif n'a pas de fin",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "stem": "Parmi les propositions suivantes relatives à Jean-Baptiste de Lamarck, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Il défend une théorie transformiste",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Sa théorie est exposée dans Philosophia Zoologica en 1909",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Il accepte l'idée de fixité des espèces",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Il accorde un rôle important au milieu dans la transformation des organismes",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Il explique l'évolution par la sélection naturelle entre individus",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "stem": "Parmi les propositions suivantes relatives à Charles Darwin, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Selon Darwin, le milieu provoque volontairement les mutations nécessaires à l'adaptation",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Selon Darwin, la variabilité constitue le matériau du changement évolutif",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Le mot « évolution » apparaît dès le titre intégral de la première édition de « L'Origine des espèces »",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Les ressources limitées du milieu entraînent une compétition entre individus",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Darwin dispose d'une explication complète de l'origine génétique de la variabilité",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "stem": "Parmi les propositions suivantes relatives aux idées reçues concernant la théorie de l'évolution, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "La théorie de l'évolution est une théorie irréfutable scientifiquement",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Certains caractères peuvent être inutiles, voire contraignants",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "La sélection naturelle peut avoir un coût élevé, la survie étant l'exception et la mort la règle",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "La crosse aortique humaine constitue une structure entièrement nouvelle sans héritage historique",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "La compréhension d'un organe repose uniquement sur sa fonction actuelle",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "stem": "Parmi les propositions suivantes relatives aux sens du mot « évolution », laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "B",
+       "text": "L'évolution biologique est parfois confondue à tort avec une marche vers le progrès",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Le processus évolutif peut produire à la fois de la régularité et du changement",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "L'évolution biologique impose nécessairement une amélioration continue du vivant",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Toute espèce actuelle est plus évoluée que toute espèce fossile",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "stem": "Parmi les propositions suivantes relatives aux courants créationnistes, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Selon le créationnisme métaphysique, la puissance divine a créé ou crée en permanence la matière et l'esprit",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Le créationnisme « vieille Terre » considère la Terre comme âgée d'environ 6 000 ans",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Le « dessein intelligent » nie le principe de l'évolution",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Le créationnisme « vieille Terre » est présenté comme pleinement conforme aux données scientifiques",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Le créationnisme scientifique exclut toute intervention divine de son explication",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "stem": "Parmi les propositions suivantes relatives à Carl von Linné, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Il est un naturaliste suédois",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Il fonde sa classification principalement sur le registre fossile",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Il pose les bases du système moderne de nomenclature des espèces",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Il considère que les espèces dérivent toutes d'un ancêtre commun par sélection naturelle",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Il défend une conception fixiste des espèces",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "stem": "Parmi les propositions suivantes relatives à Georges Cuvier, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Il est transformiste",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Il s'oppose à la théorie de Buffon",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Il explique les extinctions d'espèces fossiles par des catastrophes successives",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Il défend l'hérédité des caractères acquis",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Sa théorie a été largement reprise dans la théorie créationniste dite de la « vieille Terre »",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "stem": "Parmi les propositions suivantes relatives au transformisme de Lamarck, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Dans sa théorie, les espèces s'éteignent sans se transformer",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Les êtres vivants se modifieraient face aux variations durables de leur milieu",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Selon Lamarck, l'usage ou le non-usage pourrait modifier les organes",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Les transformations acquises seraient transmises à la descendance",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Lamarck affirme que les mutations aléatoires constituent un mécanisme évolutif",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "stem": "Parmi les propositions suivantes relatives à Geoffroy Saint-Hilaire, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Il considère que la transformation des espèces doit s'appuyer sur l'anatomie comparée",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Sa loi des connexions indique que les organes conservent entre eux les mêmes relations",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Sa loi de permanence indique qu'aucun organe nouveau ne se crée",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Il affirme que tout organe peut se développer indépendamment des autres organes",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Il défend notamment le fixisme de Cuvier",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "stem": "Parmi les propositions suivantes relatives à la théorie de De Vries, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "De Vries définit les mutations comme des transformations spontanées et héréditaires",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Il considère que de nouvelles espèces peuvent apparaître par macro-mutations",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Il défend exclusivement un transformisme lent et graduel identique à celui de Darwin",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Dans sa théorie, la sélection naturelle crée les mutations nécessaires",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Aujourd'hui, la théorie de De Vries est considérée comme fausse car aucun changement brusque n'a pu être scientifiquement observé",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "stem": "Parmi les propositions suivantes relatives à la génétique généalogique de Morgan, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Les gènes sont localisés sur les chromosomes",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Morgan établit des cartes de distribution des gènes sur les chromosomes",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "La sélection naturelle constitue le mécanisme central de sa théorie",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Son modèle repose sur la transmission des caractères acquis par usage",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Son modèle s'inscrit dans la continuité du mutationnisme de De Vries",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "stem": "Parmi les propositions suivantes relatives à la théorie synthétique de l'évolution, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'anagenèse est la scission d'une lignée ancestrale en plusieurs lignées descendantes",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Elle concilie notamment la génétique mendélienne et la sélection naturelle",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Elle considère l'individu comme l'unique unité évolutive",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Elle est issue des paléontologues, des systématiciens et des généticiens",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Elle est basée sur l'essor de la génétique du développement dans la biologie moderne",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "stem": "Parmi les propositions suivantes relatives aux forces de l'évolution biologique, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Les mutations peuvent être spontanées ou induites par des agents extérieurs",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Seules les mutations sur les gamètes sont pertinentes pour l'évolution",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "La recombinaison génétique est considérée comme une force de l'évolution",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "L'effet fondateur correspond à la dérive génétique survenant sur une petite population isolée d'une grande",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "stem": "Parmi les propositions suivantes relatives à la spéciation, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "La spéciation intervient quand deux groupes d'individus isolés se rejoignent",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "La spéciation est toujours liée à des raisons géographiques",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "La spéciation parapatrique concerne les populations voisines évoluant différemment le long d'un gradient",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "La spéciation sympatrique concerne la divergence se produisant dans la même zone géographique grâce à des préférences écologiques ou sexuelles différentes à l'intérieur de la population",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "stem": "Parmi les propositions suivantes relatives aux définitions de l'espèce, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Les espèces hybrides sont toujours infertiles",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Une espèce rassemble tous les individus qui sont interféconds",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Les critères morpho-anatomiques s'appliquent pour la pratique taxinomique utilisée en paléontologie",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Les espèces jumelles corroborent la définition morphologique des espèces",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f13",
+   "fiche": "Fiche 13",
+   "title": "Numérique et santé — L'informatique de santé",
+   "questions": [
+    {
+     "n": 1,
+     "stem": "Parmi les propositions suivantes relatives aux champs d'intérêt de l'informatique, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Le C de CRUD correspond à Create : créer les données",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Le R de CRUD correspond à Replace : remplacer les données",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Le U de CRUD correspond à Update : mettre à jour les données",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Le stockage des données physique consiste à inscrire l'information dans un support physique",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "stem": "Parmi les propositions suivantes relatives à l'informatique de santé, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Les données individuelles sont exprimées avec un enregistrement par personne",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Le dossier médical est défini par le Code de la Santé Publique comme l'ensemble des pièces documentaires concernant un patient",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Le taux d'hémoglobine est un exemple de donnée subjective",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "La description d'un mal de dos par le patient appartient aux données interprétatives",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "L'impression d'une IRM normale par un soignant est un exemple de donnée objective",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "stem": "Parmi les propositions suivantes relatives aux bases de données de réutilisation, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'EDS est une base de données au niveau national",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Le SNDS est une base de données au niveau national",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Le SNDS est mis à disposition par l'Assurance maladie",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Le SNDS est accessible librement pour la recherche et les entreprises",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Le Health Data Hub a vocation à réunir le SNDS et à le relier à d'autres bases de données pour la recherche",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "stem": "Parmi les propositions suivantes relatives aux données produites par le patient, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Elle ne concerne que les données produites dans un cadre médical",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Une donnée publiée devient publique",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Publier ses données de santé est un droit personnel du patient",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "La publication de ces données présente des risques comme la découverte par l'assureur d'une pathologie non déclarée",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Les professionnels de santé peuvent diffuser les données de leurs patients",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "stem": "Parmi les propositions suivantes relatives aux données agrégées, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Elles présentent beaucoup moins de problèmes d'autorisation car elles ne sont pas confidentielles",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Les données écologiques sont des données à l'échelle d'une population ou d'une période",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "MEDLINE est une base de données bibliographique de la Haute Autorité de Santé",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Ces données sont vouées à enrichir d'autres jeux de données individuelles",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Toutes les connaissances sont libres de droit et accessibles gratuitement",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "stem": "Parmi les propositions suivantes relatives à l'accès aux données pour le soin individuel, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Le Code de la Santé Publique correspond à une version moins détaillée du code de déontologie médicale",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Il est autorisé de parler nominativement d'un patient sans son consentement si le patient est un membre de sa famille",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "Le CSP définit l'équipe de soin comme étant tous les professionnels d'un même hôpital",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "La notion de parcimonie nécessite de limiter la transmission des informations au strict nécessaire",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "stem": "Parmi les propositions suivantes relatives à l'opt-out, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Toutes les personnes sont incluses par défaut mais informées de leur droit de retrait",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Les patients sont informés à chaque nouvelle étude réalisée",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Le droit de retrait est recueilli, tracé et appliqué",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Un registre des traitements de recherche est nécessaire en contrepartie de l'accord initial de la personne",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "L'opt-out est possible pour des études à des fins commerciales",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "stem": "Parmi les propositions suivantes relatives aux bases de données pour la recherche, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Une base nominative contient le nom et le prénom, ou une partie, ou certaines informations identifiantes",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "L'email et le numéro de téléphone peuvent être inclus dans une BDD indirectement nominative",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Toute base de données individuelle non nominative est potentiellement indirectement nominative",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Une base sans nom ni prénom est anonyme",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Une photo du visage est considérée comme nominative",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "stem": "Parmi les propositions suivantes relatives à la télésanté, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "La téléconsultation est une consultation à distance, forcément synchrone, entre un patient et un professionnel médical",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "La téléexpertise est autorisée sur une liste d'actes, mais n'est pas généralisée",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Dans la téléexpertise, un professionnel de santé interagit à distance avec un autre professionnel de santé",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Dans la téléassistance, un soignant agit tandis qu'un autre le guide à distance",
+       "correct": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "fiche": "Fiche 6",
+   "title": "Anthropologie — L'histoire de la Terre",
+   "questions": [
+    {
+     "n": 1,
+     "stem": "Parmi les propositions suivantes relatives à la recherche des traces de la vie, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Le métabolisme est la caractéristique essentielle à la vie qui est apparue en premier",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Les trois fonctions du métabolisme impliquent la production d'énergie, la fabrication et le recyclage de constituants de la matière minérale",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Selon la théorie de W. Gilbert, l'ARN serait apparu avant l'ADN chez les organismes primitifs",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Les membranes actuelles sont principalement constituées de molécules amphiphiles organisées en bicouche",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "La membrane permet de confiner le métabolisme et le matériel génétique dans un compartiment",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "stem": "Parmi les propositions suivantes relatives aux trois caractéristiques fondamentales pour définir la vie, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Un isolement partiel par les membranes est impératif pour la survie de la cellule",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "La production en laboratoire de grandes quantités d'ARN dans les conditions de la Terre primitive a définitivement validé l'hypothèse du « monde à ARN »",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "L'animal est présenté comme un organisme chimio-organo-hétérotrophe",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Tout organisme actuel dispose d'un code génétique susceptible de mutations",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Il est établi que les premiers organismes étaient exclusivement autotrophes",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "stem": "Parmi les propositions suivantes relatives à l'apparition de la vie sur Terre, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'expérience de Miller et Urey a permis de produire notamment des acides aminés à partir d'un mélange gazeux soumis à la chaleur et à des décharges électriques",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Le concept de « soupe prébiotique » reste utilisé malgré les révisions de la composition supposée de l'atmosphère primitive",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "L'apparition des premières briques élémentaires via les sources hydrothermales constitue la théorie la moins probable en raison du facteur de dissolution des briques dans l'océan",
+       "correct": false
+      },
+      {
+       "label": "D",
+       "text": "L'expérience de Miller et Urey démontre que l'atmosphère primitive constituait nécessairement l'unique source des briques élémentaires du vivant",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "L'hypothèse extraterrestre est exclue car aucun acide aminé n'a jamais été retrouvé dans une météorite",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "stem": "Parmi les propositions suivantes relatives aux premières conceptions de l'histoire de la Terre, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'âge actuellement retenu pour la Terre est de 4,55 milliards d'années",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "Les modifications lentes ou brutales de la surface terrestre ont permis à Aristote d'estimer que la fin de la Terre a environ 6 000 ans",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Les thèses chrétiennes du 16ème siècle estimaient l'âge de la Terre à plusieurs milliers d'années",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Les stoïciens concevaient l'histoire terrestre comme linéaire",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Les conceptions judéo-chrétiennes excluaient toute tentative d'établir une chronologie de la Terre",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "stem": "Parmi les propositions suivantes relatives aux « chronomètres » géologiques développés à partir du XVIIIème siècle, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Edmond Halley propose en 1715 d'utiliser l'acidité de l'océan comme chronomètre géologique",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "Buffon estime en 1778 que la Terre doit avoir au minimum 25 000 ans",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Buffon envisage une Terre initialement en fusion se consolidant progressivement par refroidissement",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Buffon estime à 2 905 ans le temps nécessaire pour que la Terre atteigne sa température actuelle",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "L'étude des couches sédimentaires conduit à privilégier des durées limitées à quelques siècles",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "stem": "Parmi les propositions suivantes relatives aux plus anciennes traces de vie terrestre, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "B",
+       "text": "Le Pilbara oriental en Australie présente des colonies microbiennes lithotrophes datées d'environ 3,5 milliards d'années",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Les roches d'Isua au Groenland permettent de rechercher des biosignatures malgré leur métamorphisme",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Les gneiss d'Acasta au Canada constituent l'un des principaux sites où des microfossiles anciens ont été directement observés",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "Les premiers microfossiles identifiés sont datés de 4,1 milliards d'années",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "stem": "Parmi les propositions suivantes relatives à l'Hadéen, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'Hadéen est caractérisé par une atmosphère déjà riche en dioxygène",
+       "correct": false
+      },
+      {
+       "label": "B",
+       "text": "La genèse de la Lune est située vers -4,5 milliards d'années et associée à l'impact du planétoïde Théia",
+       "correct": true
+      },
+      {
+       "label": "C",
+       "text": "Une proto-croûte continentale apparaît vers -4,4 milliards d'années, participant au refroidissement de la planète",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Le grand bombardement tardif est situé vers -4,1 milliards d'années",
+       "correct": true
+      },
+      {
+       "label": "E",
+       "text": "À la fin de l'Hadéen, les conditions nécessaires à l'émergence de la vie ne sont toujours pas réunies",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "stem": "Parmi les propositions suivantes relatives à l'Archéen, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "Cet éon est caractérisé par l'absence de marée en raison de l'important éloignement de la Lune de la Terre par rapport à aujourd'hui",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Les stromatolites témoignent d'une activité photosynthétique de cyanobactéries dès environ -3,5 milliards d'années",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Une couche d'ozone abondante protège déjà la surface terrestre pendant l'Archéen",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Le méthane produit par les archées méthanogènes possède un effet de serre environ trente fois plus faible que celui du dioxyde de carbone",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "stem": "Parmi les propositions suivantes relatives au Phanérozoïque, laquelle (lesquelles) est (sont) exacte(s) ?",
+     "items": [
+      {
+       "label": "A",
+       "text": "L'explosion cambrienne correspond à la genèse de presque tous les grands embranchements animaux entre environ -541 et -530 millions d'années",
+       "correct": true
+      },
+      {
+       "label": "B",
+       "text": "L'Ordovicien voit apparaître des innovations telles que les intestins, les mâchoires, les yeux et des squelettes internes minéralisés",
+       "correct": false
+      },
+      {
+       "label": "C",
+       "text": "Les premières plantes terrestres de l'Ordovicien sont de petite taille et ressemblent davantage aux bryophytes",
+       "correct": true
+      },
+      {
+       "label": "D",
+       "text": "Les premières plantes vasculaires apparaissent seulement au Dévonien supérieur",
+       "correct": false
+      },
+      {
+       "label": "E",
+       "text": "Les insectes apparaissent pour la première fois au Carbonifère",
+       "correct": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
